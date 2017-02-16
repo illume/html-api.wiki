@@ -1,5 +1,7 @@
 # html API
 
+By other names...
+
 * declarative definition
 * DOM api
 * markup API.
@@ -13,6 +15,8 @@ We might be...
 * you, js enthusiast developer wanting to make your code more usable by others.
 * them, HTML/CSS developers, backend developers, hobby devs, copy/paste heroes
 * https://twitter.com/LeaVerou
+* https://www.smashingmagazine.com/2017/02/designing-html-apis/
+
 
 # I don't like Green Eggs and Ham.
 
@@ -21,7 +25,6 @@ We might be...
     I don't like them anywhere.
 
 It contains just 50 different words: a, am, and, anywhere, are, be, boat, box, car, could, dark, do, eat, eggs, fox, goat, good, green, ham, here, house, I, if, in, let, like, may, me, mouse, not, on, or, rain, Sam, say, see, so, thank, that, the, them, there, they, train, tree, try, will, with, would, you.
-
 
 # documentation
 
@@ -33,11 +36,19 @@ It contains just 50 different words: a, am, and, anywhere, are, be, boat, box, c
 * http://isotope.metafizzy.co/
 
 
+# Making a HTML API for another library.
+
+Pie charts from the data in a table.
+
+http://jsfiddle.net/g1shagr6/4/
+
+
 # http://markapp.io/
 
 A list of tools with HTML APIs.
 
 ## Free marketing for JS code with nice APIs.
+
 
 
 # People who write HTML & CSS! How comfortable are you with JavaScript?
@@ -142,8 +153,3 @@ You want to happen in the whole page. Not per widget
     <html><body data-pretty="extra">
     <script ... data-pretty="extra">
 
-# Making a HTML API for another library.
-
-Pie charts from the data in a table.
-
-http://jsfiddle.net/g1shagr6/4/
