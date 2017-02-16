@@ -6,6 +6,7 @@ By other names...
 * DOM api
 * markup API.
 
+---
 
 # me, you, them
 
@@ -17,6 +18,7 @@ We might be...
 * https://twitter.com/LeaVerou
 * https://www.smashingmagazine.com/2017/02/designing-html-apis/
 
+---
 
 # I don't like Green Eggs and Ham.
 
@@ -25,6 +27,9 @@ We might be...
     I don't like them anywhere.
 
 It contains just 50 different words: a, am, and, anywhere, are, be, boat, box, car, could, dark, do, eat, eggs, fox, goat, good, green, ham, here, house, I, if, in, let, like, may, me, mouse, not, on, or, rain, Sam, say, see, so, thank, that, the, them, there, they, train, tree, try, will, with, would, you.
+
+---
+
 
 # documentation
 
@@ -35,6 +40,7 @@ It contains just 50 different words: a, am, and, anywhere, are, be, boat, box, c
 * https://getbootstrap.com/javascript/
 * http://isotope.metafizzy.co/
 
+---
 
 # Making a HTML API for another library.
 
@@ -42,6 +48,7 @@ Pie charts from the data in a table.
 
 http://jsfiddle.net/g1shagr6/4/
 
+---
 
 # http://markapp.io/
 
@@ -49,6 +56,7 @@ A list of tools with HTML APIs.
 
 ## Free marketing for JS code with nice APIs.
 
+---
 
 
 # People who write HTML & CSS! How comfortable are you with JavaScript?
@@ -57,7 +65,11 @@ A list of tools with HTML APIs.
 	34% Somewhat comfortable.
 	48% Very comfortable!
 
+---
+
 # html5 example of autocomplete
+
+Improve communication.
 
 	<label>
 	 Drinks:
@@ -71,19 +83,20 @@ A list of tools with HTML APIs.
 	 </datalist>
 	</label>
 
-
-# improve communication 
+---
 
 # when do you need a HTML api?
 
 * when a html programmer might want to use it.
 * a designer or developer might want to tweak it using html.
 
+---
+
 # initialisation
 
-* use a selector. <div class="make-pretty"></div>
+* use a selector. <div data-make-pretty></div>
 * opt out
-    <span class="no-pretty"></span>
+    <span data-make-pretty data-no-auto-pretty></span>
 
 * also allow js initialisation.
     * opt out in html lets you configure it in js.
@@ -91,9 +104,11 @@ A list of tools with HTML APIs.
 * on script tag.
     * <script ... >
 
+---
+
 # minimize markup
 
-	This: <div class="make-pretty"></div>
+	This: <div data-make-pretty></div>
 
 	VS this:
 		<div class="pretty-wrapper">
@@ -104,6 +119,8 @@ A list of tools with HTML APIs.
 				<div class="witty-quote"></div>
 			</div>
 		</div>
+
+---
 
 # instance settings, options
 
@@ -117,6 +134,7 @@ A list of tools with HTML APIs.
 	    <datalist id=drinks>
 		  <option value="Ginger Tea">
 		</datalist>
+---
 
 # isotype, using JSON can be tricky for people who don't know what quotes are.
 
@@ -131,10 +149,13 @@ A list of tools with HTML APIs.
 
 How do they know to change itemSelector to item-selector?
 
+---
 
 # validators, html cleaners, feed parsers, for rss/atom and post syndication.
 
 I ran examples through feedparser, and a html5 validator.
+
+---
 
 ## pass
 
@@ -145,6 +166,7 @@ I ran examples through feedparser, and a html5 validator.
 
     <div makeitpretty="asdf"></div>
 
+---
 
 # global settings
 
