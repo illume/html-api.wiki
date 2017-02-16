@@ -137,10 +137,13 @@ I ran examples through feedparser, and a html5 validator.
 
 # global settings
 
-You want to happen in the whole page.
+You want to happen in the whole page. Not per widget
 
-* not per widget
-* <html><body data-pretty="extra">
-* <script ... data-pretty="extra">
+    <html><body data-pretty="extra">
+    <script ... data-pretty="extra">
 
+# Making a HTML API for another library.
 
+Pie charts from the data in a table.
+
+http://jsfiddle.net/g1shagr6/4/
